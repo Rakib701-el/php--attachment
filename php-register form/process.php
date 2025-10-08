@@ -41,13 +41,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (!$hasError) {
         $success = "Registration successful!";
         
-        // Optional: save to DB or do something with the data
-
-        // Clear fields
         $name = $email = $password = $confirmPass = $number = "";
     }
 }
 ?>
+
 
 
 
